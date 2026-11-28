@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">G102 Control</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_dpi">DPI</string>
+    <string name="nav_rgb">RGB</string>
+    <string name="nav_polling">Polling</string>
+    <string name="nav_buttons">Buttons</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_scan_usb">Scan USB Devices</string>
+    <string name="action_request_permission">Grant USB Permission</string>
+    <string name="action_connect_handshake">Connect &amp; Inspect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="status_read_only">Read-Only Diagnostic Mode</string>
+    <string name="cd_mouse_hero">Logitech G102 gaming mouse visual illustration</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+</resources>

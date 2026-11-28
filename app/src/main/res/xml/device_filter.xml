@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logitech USB Vendor ID 0x046D = 1133 -->
+    <usb-device vendor-id="1133" />
+</resources>

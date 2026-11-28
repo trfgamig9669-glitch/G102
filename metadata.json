@@ -1,0 +1,6 @@
+{
+  "name": "G102 Control",
+  "description": "Unofficial Android USB OTG HID++ 2.0 companion app for the Logitech G102 LIGHTSYNC Gen 2 gaming mouse",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
